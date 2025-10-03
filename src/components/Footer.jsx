@@ -2,13 +2,19 @@ import React from 'react'
 
 const Footer = () => {
   return (
+    // Main Footer Container: Container chính cho toàn bộ chân trang với màu nền và đệm được xác định.
     <div className='bg-[#f6f9fc] px-6 pt-8 text-gray-500/80 md:px-16 lg:px-24 xl:px-32'>
+        {/* Top Section: Chứa các cột nội dung chính của chân trang. */}
         <div className='flex flex-wrap justify-between gap-12 md:gap-6'>
+            
+            {/* Column 1: Brand Info & Social Links */}
             <div className='max-w-80'>
                 <img src="https://raw.githubusercontent.com/prebuiltui/prebuiltui/main/assets/dummyLogo/dummyLogoColored.svg" alt="logo" className='h-8 mb-4 md:h-9' />
                 <p className='text-sm'>
+                    {/* Placeholder text mô tả thương hiệu. */}
                     Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text
                 </p>
+                {/* Social Media Icons */}
                 <div className='flex items-center gap-3 mt-4'>
                     {/* Instagram */}
                     <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -29,6 +35,7 @@ const Footer = () => {
                 </div>
             </div>
 
+            {/* Column 2: Company Links */}
             <div>
                 <p className='text-lg text-gray-800'>COMPANY</p>
                 <ul className='flex flex-col gap-2 mt-3 text-sm'>
@@ -40,6 +47,7 @@ const Footer = () => {
                 </ul>
             </div>
 
+            {/* Column 3: Support Links */}
             <div>
                 <p className='text-lg text-gray-800'>SUPPORT</p>
                 <ul className='flex flex-col gap-2 mt-3 text-sm'>
@@ -51,6 +59,7 @@ const Footer = () => {
                 </ul>
             </div>
 
+            {/* Column 4: Newsletter Signup */}
             <div className='max-w-80'>
                 <p className='text-lg text-gray-800'>STAY UPDATED</p>
                 <p className='mt-3 text-sm'>
@@ -65,8 +74,13 @@ const Footer = () => {
                 </div>
             </div>
         </div>
+
+        {/* Horizontal Divider */}
         <hr className='mt-8 border-gray-300' />
+
+        {/* Bottom Section: Copyright and Legal Links */}
         <div className='flex flex-col items-center justify-between gap-2 py-5 md:flex-row'>
+            {/* Copyright Text - Năm được cập nhật động. */}
             <p>© {new Date().getFullYear()} Brand. All rights reserved.</p>
             <ul className='flex items-center gap-4'>
                 <li><a href="#">Privacy</a></li>
